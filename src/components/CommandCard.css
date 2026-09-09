@@ -1,0 +1,60 @@
+.command-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.command-card:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+.card-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 0.4rem;
+}
+
+.card-command {
+  display: block;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9rem;
+  background: #f0f0ff;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  color: #6c63ff;
+  margin-bottom: 0.4rem;
+  word-break: break-all;
+}
+
+.card-description {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0;
+}
+
+.card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+@media (min-width: 480px) {
+  .card-actions {
+    flex-direction: row;
+  }
+}

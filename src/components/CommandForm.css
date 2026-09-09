@@ -1,0 +1,74 @@
+.command-form {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.form-title {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.form-field {
+  margin-bottom: 1rem;
+}
+
+.form-field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #fafafa;
+  transition: border-color 0.2s;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 2px solid #6c63ff;
+  outline-offset: -1px;
+  border-color: #6c63ff;
+  background: #fff;
+}
+
+.command-input {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.form-actions .btn-primary {
+  flex: 1;
+}
+
+.btn-cancel {
+  background: #eee;
+  color: #555;
+  padding: 0.7rem 1.2rem;
+  min-height: 44px;
+}
+
+.btn-cancel:hover {
+  background: #ddd;
+}
